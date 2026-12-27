@@ -3,7 +3,7 @@
 
 package:
   name: r-metatools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 845fa93d4337e77d8b8ba0a73bddd589c1963d0ee02eb7187aaac28563d9d400
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
